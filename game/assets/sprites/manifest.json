@@ -1,0 +1,68 @@
+{
+  "theme": "time-glitch",
+  "style": {
+    "base": "readable pixel art silhouettes",
+    "rule": "every design contains at least one era-wrong prop or material",
+    "accent_colors": [
+      "cyan",
+      "magenta",
+      "gold"
+    ]
+  },
+  "assets": [
+    {
+      "id": "arthur_knight",
+      "kind": "npc",
+      "path": "game/assets/sprites/npcs/arthur_knight.png",
+      "note": "medieval guardian with a time crystal core"
+    },
+    {
+      "id": "merchant_laila",
+      "kind": "npc",
+      "path": "game/assets/sprites/npcs/merchant_laila.png",
+      "note": "market merchant carrying a neon scanner and coin satchel"
+    },
+    {
+      "id": "villager_mia",
+      "kind": "npc",
+      "path": "game/assets/sprites/npcs/villager_mia.png",
+      "note": "town villager with a basket and future bracelet"
+    },
+    {
+      "id": "villager_thomas",
+      "kind": "npc",
+      "path": "game/assets/sprites/npcs/villager_thomas.png",
+      "note": "townsman with a tool wrench and mechanical brace"
+    },
+    {
+      "id": "oracle_elder",
+      "kind": "npc",
+      "path": "game/assets/sprites/npcs/oracle_elder.png",
+      "note": "mystic elder with a glowing chrono staff"
+    },
+    {
+      "id": "relic_gunner",
+      "kind": "monster",
+      "path": "game/assets/sprites/monsters/relic_gunner.png",
+      "note": "ancient beast fused with a rusted rifle"
+    },
+    {
+      "id": "cannon_crab",
+      "kind": "monster",
+      "path": "game/assets/sprites/monsters/cannon_crab.png",
+      "note": "crab creature carrying a cannon shell"
+    },
+    {
+      "id": "skyship_wisp",
+      "kind": "monster",
+      "path": "game/assets/sprites/monsters/skyship_wisp.png",
+      "note": "floating spirit with broken airship fins"
+    },
+    {
+      "id": "ruin_boar",
+      "kind": "monster",
+      "path": "game/assets/sprites/monsters/ruin_boar.png",
+      "note": "boar with scrap armor and a glitch eye"
+    }
+  ]
+}

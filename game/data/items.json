@@ -1,0 +1,35 @@
+{
+  "weapons": {
+    "rusty_sword": {"name": "生锈的剑", "atk": 3, "price": 30},
+    "iron_sword": {"name": "铁剑", "atk": 7, "price": 80},
+    "flame_blade": {"name": "烈焰之刃", "atk": 12, "price": 200},
+    "time_katana": {"name": "时空太刀", "atk": 18, "price": 500},
+    "bone_club": {"name": "骨棒", "atk": 5, "price": 50},
+    "stone_axe": {"name": "石斧", "atk": 8, "price": 100},
+    "steam_hammer": {"name": "蒸汽锤", "atk": 14, "price": 300},
+    "plasma_blade": {"name": "等离子刀", "atk": 20, "price": 600}
+  },
+  "armors": {
+    "cloth_armor": {"name": "布甲", "defense": 2, "price": 25},
+    "leather_armor": {"name": "皮甲", "defense": 5, "price": 70},
+    "chain_mail": {"name": "锁子甲", "defense": 10, "price": 180},
+    "plate_armor": {"name": "板甲", "defense": 15, "price": 400},
+    "fur_vest": {"name": "兽皮背心", "defense": 4, "price": 60},
+    "steam_suit": {"name": "蒸汽服", "defense": 12, "price": 250},
+    "nano_armor": {"name": "纳米装甲", "defense": 18, "price": 550}
+  },
+  "accessories": {
+    "speed_ring": {"name": "疾风之戒", "spd": 5, "price": 120},
+    "hp_amulet": {"name": "生命护符", "hp_bonus": 30, "price": 150},
+    "mp_crystal": {"name": "魔力水晶", "mp_bonus": 20, "price": 130},
+    "power_band": {"name": "力量臂环", "atk": 4, "price": 140}
+  },
+  "consumables": {
+    "potion_hp_s": {"name": "小治愈药水", "type": "heal_hp", "value": 30, "price": 15},
+    "potion_hp_m": {"name": "中治愈药水", "type": "heal_hp", "value": 80, "price": 40},
+    "potion_hp_l": {"name": "大治愈药水", "type": "heal_hp", "value": 200, "price": 100},
+    "potion_mp_s": {"name": "小魔力药水", "type": "heal_mp", "value": 20, "price": 20},
+    "potion_mp_m": {"name": "中魔力药水", "type": "heal_mp", "value": 60, "price": 50},
+    "revive": {"name": "复活药水", "type": "revive", "value": 50, "price": 80}
+  }
+}
